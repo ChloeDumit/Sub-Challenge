@@ -51,4 +51,3 @@ To use your own input: `bin/run path/to/basket.txt` or `bin/run -` to read from 
 - No frameworks; only stdlib + RSpec/Rake.
 - Categories must be in `config/categories.json` (no built-in fallback).
 - “Imported” means the description contains the word `imported ` (with a trailing space).
-# Sub-Challenge
