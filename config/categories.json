@@ -1,0 +1,18 @@
+{
+  "book": ["book", "books"],
+  "food": [
+    "apple",
+    "apples",
+    "banana",
+    "bananas",
+    "chocolate",
+    "chocolates",
+    "orange",
+    "oranges",
+    "grape",
+    "grapes",
+    "food",
+    "candy"
+  ],
+  "medical": ["pills", "medicine", "medication"]
+}

@@ -1,0 +1,25 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+$LOAD_PATH.unshift(File.expand_path("../lib", __dir__))
+require "challenge"
+
+def main
+  if ARGV.empty?
+    Challenge::TestBaskets::ALL.each_with_index do |basket, i|
+      puts "Output #{i + 1}:"
+      puts Challenge::Receipt.process(basket)
+      puts ""
+    end
+  elsif ARGV == ["-"]
+    puts Challenge::Receipt.process($stdin.read)
+  elsif ARGV.size == 1
+    path = ARGV[0]
+    puts Challenge::Receipt.process(File.read(path))
+  else
+    warn "Usage: ruby bin/run [file|-]"
+    exit 1
+  end
+end
+
+main
